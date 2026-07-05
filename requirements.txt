@@ -1,0 +1,9 @@
+quickfix==1.15.1; sys_platform != "win32"
+streamlit==1.45.0
+starlette==0.46.2
+apscheduler==3.10.4
+yfinance==0.2.40
+pytz==2024.1
+pandas==2.2.2
+requests==2.32.3
+python-dotenv==1.0.1

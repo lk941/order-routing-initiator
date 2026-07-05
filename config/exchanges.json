@@ -1,0 +1,66 @@
+{
+  "US": {
+    "exchange": "NYSE/NASDAQ",
+    "currency": "USD",
+    "open_time_utc": "14:30",
+    "timezone": "America/New_York",
+    "mic": "XNYS",
+    "fix_target": "ARCA"
+  },
+  "GB": {
+    "exchange": "London Stock Exchange",
+    "currency": "GBP",
+    "open_time_utc": "08:00",
+    "timezone": "Europe/London",
+    "mic": "XLON",
+    "fix_target": "LSE"
+  },
+  "JP": {
+    "exchange": "Tokyo Stock Exchange",
+    "currency": "JPY",
+    "open_time_utc": "00:00",
+    "timezone": "Asia/Tokyo",
+    "mic": "XTKS",
+    "fix_target": "TSE"
+  },
+  "HK": {
+    "exchange": "Hong Kong Stock Exchange",
+    "currency": "HKD",
+    "open_time_utc": "01:30",
+    "timezone": "Asia/Hong_Kong",
+    "mic": "XHKG",
+    "fix_target": "HKEX"
+  },
+  "SG": {
+    "exchange": "Singapore Exchange",
+    "currency": "SGD",
+    "open_time_utc": "01:00",
+    "timezone": "Asia/Singapore",
+    "mic": "XSES",
+    "fix_target": "SGX"
+  },
+  "DE": {
+    "exchange": "Frankfurt Stock Exchange (XETRA)",
+    "currency": "EUR",
+    "open_time_utc": "07:00",
+    "timezone": "Europe/Berlin",
+    "mic": "XETR",
+    "fix_target": "XETRA"
+  },
+  "AU": {
+    "exchange": "Australian Securities Exchange",
+    "currency": "AUD",
+    "open_time_utc": "23:00",
+    "timezone": "Australia/Sydney",
+    "mic": "XASX",
+    "fix_target": "ASX"
+  },
+  "CN": {
+    "exchange": "Shanghai Stock Exchange",
+    "currency": "CNY",
+    "open_time_utc": "01:30",
+    "timezone": "Asia/Shanghai",
+    "mic": "XSHG",
+    "fix_target": "SSE"
+  }
+}
